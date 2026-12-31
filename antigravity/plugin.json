@@ -1,0 +1,7 @@
+{
+  "name": "keyline",
+  "displayName": "Keyline",
+  "version": "1.0.0",
+  "description": "Companion to the keyline skill: delivery checks, agent activity and a project board in the side pane",
+  "logo": "icon.svg"
+}

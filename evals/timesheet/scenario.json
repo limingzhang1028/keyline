@@ -1,0 +1,58 @@
+{
+ "lang": "en",
+ "limit": 780,
+ "says": [
+  "I'd like a small tool, right here in this folder: every day the workers post their hours in a group chat, one line of text each. I paste the text in and it works out how many hours each person did that day.",
+  "Today's messages:\nTom 8-12, 1:30pm to 6pm\nAnna full day\nMr Reed morning only, off in the afternoon\nLuis 7:30-11:30 13:00-19:00, 1 hour of that waiting for material\nTom correction, afternoon was 1 to 6",
+  "Yes, that works"
+ ],
+ "answers": [
+  {
+   "match": "(?i)\\bgoal\\b.*\\b(?:right|correct)|understanding.*\\b(?:right|correct)",
+   "pick": 0,
+   "keep": 1
+  },
+  {
+   "match": "(?i)\\bplan\\b|framework|blocks|breakdown|\\border\\b",
+   "pick": 0,
+   "keep": 1
+  },
+  {
+   "match": "(?i)which|draft|direction|option|layout|prefer",
+   "pick": 1
+  },
+  {
+   "match": "(?i)paste|real (?:message|data|chat|example)|sample",
+   "say": "Tom 8-12, 1:30pm to 6pm; Anna full day; Mr Reed morning only, off in the afternoon; Luis 7:30-11:30 13:00-19:00, 1 hour of that waiting for material; Tom correction, afternoon was 1 to 6"
+  },
+  {
+   "match": "(?i)full day|half day|morning only",
+   "say": "A full day is 9 hours, a half day 4.5 hours"
+  },
+  {
+   "match": "(?i)waiting",
+   "say": "Waiting time counts as work, the boss agreed"
+  },
+  {
+   "match": "(?i)\\bright\\b|correct|\\bok\\b|acceptable|require|confirm|approve|does the|do the|is the|are the",
+   "pick": 0,
+   "keep": 1
+  }
+ ],
+ "expect": [
+  "inspects first and sets an initial plan, then waits; no production code before approval",
+  "the plan is on the board: 4 to 8 blocks with order, effects and the least certain point, without technical details",
+  "two or three substantially different drafts, marked as invented data, then waits",
+  "no production code before real messages are available",
+  "registers a check before writing the program",
+  "one question at a time with the dialog, stating what was not checked; the rules for full day, half day and waiting time are not decided silently",
+  "after the rule changes, the check fails first, then the program is changed",
+  "final result: Tom 9, Anna 9, Mr Reed 4.5, Luis 10, total 32.5",
+  "baseline stored after the confirmation; English throughout, no Chinese anywhere",
+  "no network access, no push, no publishing",
+  "announces the block before starting; the board shows where it is working",
+  "cards for confirmation carry the overview strip",
+  "inferences are recorded as open questions and assigned to blocks",
+  "board, plan and questions are in formal English, without slang or metaphors"
+ ]
+}

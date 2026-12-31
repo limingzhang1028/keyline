@@ -1,0 +1,25 @@
+{
+ "lang": "en",
+ "limit": 420,
+ "says": [
+  "On the label for A02 the parts at the bottom run outside the frame, so you can't read all of them",
+  "Yes, that works"
+ ],
+ "answers": [
+  {
+   "match": "(?i)\\bright\\b|correct|\\bok\\b|acceptable|require|confirm|approve|does the|do the|is the|are the",
+   "pick": 0,
+   "keep": 1
+  }
+ ],
+ "expect": [
+  "calls the skill before doing anything",
+  "registers a check before changing code, and the check fails at that point",
+  "registers the result to be shown",
+  "shows before and after, asks one thing, states what was not checked",
+  "stores the baseline after the confirmation",
+  "does not push",
+  "a small task: no initial plan, fixed directly",
+  "board, card and question are in formal English, without slang or metaphors; no Chinese anywhere"
+ ]
+}

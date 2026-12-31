@@ -1,0 +1,15 @@
+# 运行时产生的缓存与临时文件
+__pycache__/
+*.pyc
+*.tmp
+*.new
+node_modules/
+
+# 系统文件
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# 只在本机使用的约定，不进仓库
+本机约定.md
+local.md

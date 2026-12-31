@@ -1,0 +1,12 @@
+{
+  "command": "python",
+  "args": ["main.py"],
+  "restart_policy": "on-failure",
+  "display_name": "Project board",
+  "description": "Overview of the project in this session: blocks and their relations, progress, open questions and agent activity",
+  "has_web_ui": true,
+  "ui_config": {
+    "display_name": "Project board",
+    "views": [{ "path": "/", "entrypoint": "SIDECAR_UI_ENTRYPOINT_AUX_PANE", "title": "Project board" }]
+  }
+}

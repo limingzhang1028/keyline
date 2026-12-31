@@ -1,0 +1,4 @@
+crate,order,parts
+A01,1,Post SC1;Post SC2;Rail HG1
+A02,2,Rafter R1;Rafter R2;Rafter R3;Rafter R4;Edge board F1;Edge board F2;Bracket J1
+A03,3,Door frame D1

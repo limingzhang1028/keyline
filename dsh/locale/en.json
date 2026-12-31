@@ -1,0 +1,1 @@
+{ "meta": { "title": "Keyline", "description": "Companion to the keyline skill: loads the skill for every development task, verifies recorded checks before a confirmation request or a push in sessions that loaded the skill, shows on the board which part the agent is working on, and keeps the board available inside the sandbox." } }

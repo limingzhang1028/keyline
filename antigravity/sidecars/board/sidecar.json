@@ -1,0 +1,12 @@
+{
+  "command": "python",
+  "args": ["main.py"],
+  "restart_policy": "on-failure",
+  "display_name": "项目看板",
+  "description": "当前会话所属项目的全貌：板块关系、进度、待明确事项与 AI 动态",
+  "has_web_ui": true,
+  "ui_config": {
+    "display_name": "项目看板",
+    "views": [{ "path": "/", "entrypoint": "SIDECAR_UI_ENTRYPOINT_AUX_PANE", "title": "项目看板" }]
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "name": "keyline",
+  "displayName": "Keyline",
+  "version": "1.0.0",
+  "description": "配合 keyline 技能：交付前核对、AI 动态与侧栏看板",
+  "logo": "icon.svg"
+}

@@ -1,0 +1,11 @@
+{
+  "keyline": {
+    "PreToolUse": [
+      { "matcher": "ask_question|run_command|read_file|write_file|edit_file|invoke_subagent|update_steps|search_web", "hooks": [{ "type": "command", "command": "python -S -E hook.py && exit 0", "timeout": 60 }] }
+    ],
+    "PostToolUse": [
+      { "matcher": "ask_question", "hooks": [{ "type": "command", "command": "python -S -E hook.py && exit 0", "timeout": 15 }] }
+    ],
+    "Stop": [{ "type": "command", "command": "python -S -E hook.py && exit 0", "timeout": 15 }]
+  }
+}
